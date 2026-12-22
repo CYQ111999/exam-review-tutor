@@ -4,6 +4,8 @@
 
 > A long-term exam-prep companion Agent Skill. It remembers your school, subjects and weak points, encourages you to upload a photo of your worked solutions, grades them step by step like a teacher, and saves every session to memory so you and the AI grow together.
 
+[![GitHub stars](https://img.shields.io/github/stars/CYQ111999/exam-review-tutor?style=flat-square&color=e3b341)](https://github.com/CYQ111999/exam-review-tutor/stargazers)
+[![Release](https://img.shields.io/badge/release-v1.1.0-00b894?style=flat-square)](https://github.com/CYQ111999/exam-review-tutor/releases)
 [![CI](https://github.com/CYQ111999/exam-review-tutor/actions/workflows/ci.yml/badge.svg)](https://github.com/CYQ111999/exam-review-tutor/actions/workflows/ci.yml)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-6a4ce2)](SKILL.md)
 [![License](https://img.shields.io/badge/license-MIT-2a78d6)](LICENSE)
@@ -44,7 +46,7 @@ Any host supporting Agent Skills (Claude Code / Codex / Cursor, etc.):
 /plugin install exam-review-tutor
 ```
 
-Or copy this directory into your host's skills folder. Only `python3` is needed (standard library, no dependencies, no API key).
+Or grab `exam-review-tutor.zip` from [Releases](https://github.com/CYQ111999/exam-review-tutor/releases/latest) and copy this directory into your host's skills folder. Only `python3` is needed (standard library, zero dependencies, no API key).
 
 ## Try it
 
@@ -87,4 +89,4 @@ The self-test checks the script's enforcement (17 assertions), not model behavio
 
 ---
 
-⭐ **If you think a study agent should ask first and never do the student's part, give it a star.**
+⭐ **If it helps your revision, [give it a star](https://github.com/CYQ111999/exam-review-tutor/stargazers) — and good luck on your finals!**

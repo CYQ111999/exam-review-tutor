@@ -4,7 +4,7 @@ description: 长期陪伴用户期末复习的伴学批改技能。会记住用�
 agent_created: true
 ---
 
-# Exam Review Tutor（期末复习伴学批改）
+# 期末复习伴学批改（exam-review-tutor）
 
 ## 目的
 

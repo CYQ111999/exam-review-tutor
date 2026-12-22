@@ -1,4 +1,4 @@
-name: skill-ci
+name: 技能自检 CI
 on: [push, pull_request]
 
 jobs:
