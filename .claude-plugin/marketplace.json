@@ -1,0 +1,14 @@
+{
+  "name": "exam-review-tutor",
+  "description": "长期期末复习伴学批改，权限由代码强制：逐题批改手写作答、记住薄弱点、按间隔重复排复习。",
+  "owner": {
+    "name": "exam-find contributors"
+  },
+  "plugins": [
+    {
+      "name": "exam-review-tutor",
+      "source": "./",
+      "description": "把红线写进权限表的复习 Agent：自由读记忆，任何改动先出确认卡，绝不替学生做题。"
+    }
+  ]
+}

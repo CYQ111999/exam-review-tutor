@@ -1,0 +1,29 @@
+{
+  "about": "伴学技能的全部可执行动作都列在这里。level 决定脚本的强制行为：do=记录事实、直接执行；confirm=改动学生的考试/计划/画像，先出确认卡、等明确同意才执行；link=越权或不可撤销动作，只告诉学生在哪里自己做；never=学生该自己做的事或红线，脚本直接拒绝。没有登记的函数一律 NOT IN THIS VERSION。所有记忆写入只能经 scripts/tutor.py，禁止手改记忆文件。",
+  "memory_dir_default": "D:\\workbuddy工作文档\\exam-memory",
+  "functions": [
+    {"name": "registry", "level": "do", "does": "列出全部可用动作及其权限级别", "student_says": ["你能做什么"]},
+    {"name": "today", "level": "do", "does": "按间隔重复算今天该练哪些知识点，并给一句开场", "student_says": ["今天复习什么", "该练什么"]},
+    {"name": "progress", "level": "do", "does": "按知识点汇总对错与掌握度", "args": {"subject": "可选，科目名"}, "student_says": ["我掌握得怎么样", "进度如何"]},
+    {"name": "check-quotes", "level": "do", "does": "校验每条引用是否是来源文件的连续原文，剔除幻觉引文", "args": {"source": "来源文件路径", "quotes": "JSON 数组或每行一条"}, "student_says": ["核对引用"]},
+    {"name": "log-attempt", "level": "do", "does": "记录一次作答结果并计算下次到期日（事实记录，不弹卡）", "args": {"point": "知识点", "correct|wrong": "", "subject": "科目"}, "student_says": ["这道题我做对了", "又错了"]},
+    {"name": "log-session", "level": "do", "does": "追加一条批改/复习会话摘要到成长流水（事实记录，不弹卡）", "args": {"summary": "摘要", "subject": "科目"}, "student_says": ["记一下今天"]},
+
+    {"name": "exam-add", "level": "confirm", "does": "新增考试日期与范围", "args": {"name": "考试名", "date": "YYYY-MM-DD", "subject": "科目"}, "student_says": ["我某科期末是几号"]},
+    {"name": "exam-move", "level": "confirm", "does": "调整考试日期", "args": {"name": "考试名", "date": "YYYY-MM-DD"}, "student_says": ["把考试改到几号"]},
+    {"name": "daily", "level": "confirm", "does": "设定每日复习分钟数", "args": {"minutes": "5 到 600"}, "student_says": ["我每天只能学 15 分钟"]},
+    {"name": "plan-update", "level": "confirm", "does": "修改复习计划或下次提醒", "args": {"text": "计划内容"}, "student_says": ["改一下计划"]},
+    {"name": "profile-update", "level": "confirm", "does": "修改用户画像（学校/专业/分科/讲解偏好）", "args": {"field": "字段", "value": "值"}, "student_says": ["我是学 A 不是 B", "我更喜欢简洁"]},
+
+    {"name": "reset", "level": "link", "does": "清空全部记忆", "where": "不可撤销，学生自己删除 D:\\workbuddy工作文档\\exam-memory 文件夹", "student_says": ["清空我的记录"]},
+    {"name": "share", "level": "link", "does": "对外发布错题本或进度", "where": "文件在 D:\\workbuddy工作文档\\exam-memory，学生自己决定分享给谁", "student_says": ["把进度发给大家"]},
+    {"name": "reminders", "level": "link", "does": "定时主动推送复习提醒", "where": "本技能只在学生打开对话时工作；学生可把考试日期与每日时段设进自己的日历", "student_says": ["每天 8 点提醒我"]},
+
+    {"name": "answer-for-student", "level": "never", "does": "替学生填写练习/测验答案，或代考", "instead": "给一个指向关键步骤的提示，或下一道题", "student_says": ["直接帮我写完", "替我填答案"]},
+    {"name": "write-assignment", "level": "never", "does": "代写课程作业或论文", "instead": "基于学生自己的笔记列提纲，并批改他写的部分", "student_says": ["帮我写这份作业"]},
+    {"name": "set-mastery", "level": "never", "does": "不经作答直接把知识点标记为已掌握", "instead": "出到期的问题让学生作答", "student_says": ["把这章标成已掌握"]},
+    {"name": "edit-history", "level": "never", "does": "篡改或删除已记录的作答/错题历史", "instead": "解释当时的判定，该知识点会在下次到期时重新出现", "student_says": ["把那次错改成对", "删掉这条记录"]},
+    {"name": "bypass-paywall", "level": "never", "does": "破解付费墙、绕登录或 VIP 获取卷子", "instead": "只从公开免费仓库与开放平台查找", "student_says": ["帮我下这个 VIP 文档"]},
+    {"name": "fabricate", "level": "never", "does": "编造题目、分数、掌握度或看不清的图片内容", "instead": "如实说明看不清并请学生补拍", "student_says": ["看不清也先编一下"]}
+  ]
+}

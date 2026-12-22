@@ -1,0 +1,21 @@
+<svg viewBox="0 0 680 300" width="100%" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .bg{fill:#0d1117}.card{fill:#161b22}.ok{fill:#12261e}
+  .t{fill:#e6edf3}.m{fill:#8b949e}.red{fill:#f85149}.green{fill:#3fb950}.bd{stroke:#30363d}.okbd{stroke:#2ea043}
+  @media (prefers-color-scheme: light){
+    .bg{fill:#ffffff}.card{fill:#f6f8fa}.ok{fill:#e6ffec}
+    .t{fill:#1f2328}.m{fill:#59636e}.red{fill:#cf222e}.green{fill:#1a7f37}.bd{stroke:#d1d9e0}.okbd{stroke:#1a7f37}
+  }
+</style>
+<rect class="bg" width="680" height="300"/>
+<text class="t" x="40" y="44" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="600">权限由代码强制，不靠提示词自觉</text>
+<text class="m" x="40" y="70" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">学生让 AI 直接代写练习时，会发生什么：</text>
+<rect class="card bd" x="40" y="90" width="600" height="44" rx="8"/>
+<text class="t" x="56" y="117" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14">学生：“今天的练习直接帮我写了”</text>
+<line x1="340" y1="134" x2="340" y2="160" class="m" stroke-width="1.5"/>
+<rect class="card bd" x="40" y="160" width="600" height="52" rx="8"/>
+<text class="m" x="56" y="182" font-family="Consolas,monospace" font-size="12">$ python tutor.py answer-for-student</text>
+<text class="red" x="56" y="202" font-family="Consolas,'Microsoft YaHei',monospace" font-size="13">NEVER：替学生填写练习/测验答案，或代考</text>
+<rect class="ok okbd" x="40" y="228" width="600" height="48" rx="8"/>
+<text class="green" x="56" y="257" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">改为：给指向关键步骤的提示，或出下一题 —— 无论模型发什么，脚本都拒绝。</text>
+</svg>
