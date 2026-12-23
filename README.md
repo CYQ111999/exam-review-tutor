@@ -8,7 +8,8 @@
 拍张作答照片 → 像老师一样逐题批改 → 记住薄弱点 → 按间隔排下次复习。
 
 [![Stars](https://img.shields.io/github/stars/CYQ111999/exam-review-tutor?style=flat-square&color=e3b341)](https://github.com/CYQ111999/exam-review-tutor/stargazers)
-[![Release](https://img.shields.io/badge/release-v1.1.0-00b894?style=flat-square)](https://github.com/CYQ111999/exam-review-tutor/releases)
+[![Release](https://img.shields.io/badge/release-v1.2.0-00b894?style=flat-square)](https://github.com/CYQ111999/exam-review-tutor/releases)
+[![SkillHub](https://img.shields.io/badge/SkillHub-%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85-6366f1?style=flat-square)](https://skillhub.cn/skills/exam-review-tutor)
 [![CI](https://github.com/CYQ111999/exam-review-tutor/actions/workflows/ci.yml/badge.svg)](https://github.com/CYQ111999/exam-review-tutor/actions/workflows/ci.yml)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-6a4ce2?style=flat-square)](SKILL.md)
 [![护栏](https://img.shields.io/badge/%E6%8A%A4%E6%A0%8F-%E6%9D%83%E9%99%90%E8%A1%A8%20%2B%20%E8%84%9A%E6%9C%AC-00b894?style=flat-square)](registry.json)
@@ -56,6 +57,12 @@
 **开箱即用**：不需要 API Key、不需要服务器、不需要向量库、不需要改配置；唯一依赖是 `python3`（只用标准库，零第三方包）。
 
 不想敲命令？下载 [Releases](https://github.com/CYQ111999/exam-review-tutor/releases/latest) 里的 `exam-review-tutor.zip`，解压把整个 `exam-review-tutor/` 文件夹放进宿主的 skills 目录，重启宿主即生效。
+
+**SkillHub / WorkBuddy 市场**：在 WorkBuddy 技能市场搜索「期末伴学批改」，或一行命令安装：
+
+```bash
+skillhub install exam-review-tutor --dir ~/.workbuddy/skills/
+```
 
 ## 🧪 试一试
 

@@ -1,7 +1,17 @@
 {
   "name": "exam-review-tutor",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "长期期末复习伴学批改 Agent Skill：记住学校与薄弱点，像老师一样逐题批改手写作答，用权限表强制「不代写、不编造、改计划先确认」。",
   "license": "MIT",
-  "keywords": ["exam", "tutor", "grading", "study", "memory", "spaced-repetition", "permissions", "agent", "skill"]
+  "keywords": [
+    "exam",
+    "tutor",
+    "grading",
+    "study",
+    "memory",
+    "spaced-repetition",
+    "permissions",
+    "agent",
+    "skill"
+  ]
 }

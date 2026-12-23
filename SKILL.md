@@ -1,6 +1,20 @@
 ---
 name: exam-review-tutor
-description: 长期陪伴用户期末复习的伴学批改技能。会记住用户的学校、专业、正在复习的科目与分科（如大学物理 A/B）、学习习惯与薄弱点，主动协助制定复习计划、鼓励用户做完题后在同对话上传作答图片，然后像老师一样逐题详细讲解与批改，并把每次的掌握情况沉淀到记忆里，实现 AI 与用户同步成长。触发边界：当意图是「复习、批改、讲题、我做完一页拍给你、这科薄弱、排复习计划、看进度」时用本技能；若用户只是「找卷子 / 要下载直链」，优先用配套的 exam-find-skill。
+slug: exam-review-tutor
+displayName: "期末伴学批改"
+display_name: "期末伴学批改"
+display_name_en: "Exam Review Tutor"
+version: 1.2.0
+summary: "长期复习伴学：记住学校、科目与薄弱点，拍照上传作答后像老师一样逐题批改，间隔重复排复习；代码护栏保证不代写、不编造、改计划先确认。"
+description: "长期陪伴期末复习的伴学批改技能。会记住你的学校、专业、正在复习的科目与分科、学习习惯和薄弱点，主动制定复习计划；你做完题拍图上传，它像老师一样逐题详细讲解与批改（对 / 错 / 卡在哪一步 / 怎么补），把掌握情况沉淀进记忆并按 1/3/7/15/30/60 天间隔安排下次复习。权限表 + 脚本强制「不代写答案、不编造进度、改计划先确认」，记忆独立存放不随重装丢失。当用户说「帮我复习 / 批改这页 / 讲这道题 / 排期末计划 / 看进度」时使用。触发边界：找卷子 / 下载直链用配套的 exam-find-skill。"
+description_zh: "长期期末复习伴学批改：拍照上传作答后逐题讲解，记住薄弱点并用间隔重复安排复习；权限表 + 脚本强制不代写、不编造、改计划先确认。"
+description_en: "A long-term exam-prep tutor that remembers your school, subjects and weak spots, grades photo uploads step by step like a teacher, schedules spaced review, and enforces no-ghostwriting / no-fabrication / confirm-first rules in code."
+tags: [exam, study, tutor, grading, spaced-repetition, memory, 期末, 复习, 批改, 伴学]
+license: MIT
+homepage: "https://github.com/CYQ111999/exam-review-tutor"
+author: "陈弈全"
+examples_zh: ["我做完这页高数题了，拍给你帮我批改讲解", "帮我按还剩 20 天排一份大学物理 B 复习计划", "根据我的错题出 5 道同类题让我练"]
+examples_en: ["I finished this page of calculus problems - grade and explain them for me", "Make a 20-day review plan for University Physics B", "Give me 5 similar problems based on my mistakes"]
 agent_created: true
 ---
 
